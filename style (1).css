@@ -1,0 +1,335 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0a0a0a;
+  color: #f4f4f4;
+  scroll-behavior: smooth;
+}
+
+.hero-banner {
+  height: 100vh;
+  background: linear-gradient(to right, rgba(0,0,0,0.9), rgba(0,0,0,0.6)),
+              url('images/batman-bg.jpg') center/cover no-repeat fixed;
+}
+
+.movie-title {
+  font-family: 'Orbitron', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 0 0 15px #ff0000;
+}
+
+.poster {
+  transition: transform 0.4s ease;
+}
+.poster:hover {
+  transform: scale(1.1);
+}
+
+.neon-glow {
+  box-shadow: 0 0 20px rgba(255,0,0,0.7);
+}
+
+.movie-card {
+  border: none;
+  border-radius: 15px;
+  background: #1a1a1a;
+  color: #eee;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.movie-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(255,0,0,0.4);
+}
+
+.cast-card {
+  background: #111;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cast-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255,0,0,0.7);
+}
+
+.explore-btn {
+  background: linear-gradient(45deg, #ff0000, #b30000);
+  border: none;
+  padding: 12px 35px;
+  font-size: 1.2rem;
+  color: #fff;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+.explore-btn:hover {
+  background: linear-gradient(45deg, #b30000, #660000);
+  transform: scale(1.08);
+  box-shadow: 0 0 20px rgba(255,0,0,0.8);
+}
+/* Background Video */
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+/* Overlay for darkness */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); /* darker tone for readability */
+  z-index: 2;
+}
+
+/* Hero Content Styling */
+.hero-banner {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  text-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+/* Animated Title (glow effect) */
+.animated-title {
+  animation: glowFade 3s ease-in-out infinite alternate;
+}
+
+@keyframes glowFade {
+  from {
+    text-shadow: 0 0 5px #ff0000, 0 0 10px #ff0000, 0 0 20px #ff4d4d;
+  }
+  to {
+    text-shadow: 0 0 10px #b30000, 0 0 20px #ff1a1a, 0 0 30px #ff4d4d;
+  }
+}
+/* General Reset & Fonts */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0a0a0a;
+  color: #eee;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(0, 0, 0, 0.9) !important;
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease-in-out;
+}
+.navbar-brand {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px red;
+}
+.navbar.scrolled {
+  padding: 0.6rem 1rem;
+  background: rgba(0, 0, 0, 0.98) !important;
+}
+
+/* Hero Section */
+.hero-banner {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.95)),
+              url("images/gotham-bg.jpg") center/cover fixed no-repeat;
+  text-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+}
+.hero-banner h1 {
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 3px;
+  animation: fadeInDown 1.5s ease-out;
+}
+.hero-banner p {
+  animation: fadeInUp 2s ease-out;
+}
+.explore-btn {
+  background: #ff1a1a;
+  color: white;
+  border-radius: 30px;
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  transition: all 0.4s ease;
+  animation: pulse 2s infinite;
+}
+.explore-btn:hover {
+  background: #cc0000;
+  transform: scale(1.08) translateY(-3px);
+  box-shadow: 0 0 20px red, 0 0 40px rgba(255, 0, 0, 0.5);
+}
+
+/* Poster & Synopsis */
+.poster {
+  border: 5px solid #111;
+  border-radius: 20px;
+  transition: all 0.5s ease;
+}
+.poster:hover {
+  transform: scale(1.05) rotate(-2deg);
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.7);
+}
+
+/* Cards */
+.movie-card {
+  background: #111;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+  transition: all 0.4s ease;
+}
+.movie-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(255,0,0,0.4);
+}
+
+/* Cast Section */
+.cast-card {
+  background: linear-gradient(145deg, #0d0d0d, #1a1a1a);
+  border-radius: 15px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.cast-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255,0,0,0.7);
+}
+.cast-card img {
+  border: 3px solid #ff1a1a;
+  transition: transform 0.4s;
+}
+.cast-card:hover img {
+  transform: rotate(5deg) scale(1.1);
+}
+
+/* Call to Action */
+section.text-center a {
+  background: linear-gradient(90deg, #ff1a1a, #990000);
+  color: #fff;
+  border-radius: 50px;
+  padding: 1rem 2.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 0 15px rgba(255,0,0,0.6);
+  transition: all 0.4s;
+}
+section.text-center a:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 0 25px rgba(255,0,0,1);
+}
+
+/* Footer */
+footer {
+  background: #111;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  border-top: 1px solid rgba(255,0,0,0.4);
+  box-shadow: 0 -4px 15px rgba(255,0,0,0.3);
+}
+
+/* Animations */
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 15px rgba(255,0,0,0.6); }
+  50% { box-shadow: 0 0 30px rgba(255,0,0,0.9); }
+}
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* Navbar transparent to solid */
+.navbar {
+  background: rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease-in-out;
+}
+.navbar.scrolled {
+  background: rgba(0, 0, 0, 0.95);
+  padding: 0.5rem 1rem;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.6);
+}
+.nav-link {
+  color: #fff !important;
+  transition: color 0.3s;
+}
+.nav-link:hover {
+  color: #ff1a1a !important;
+}
+
+/* Scroll Down Animation */
+.scroll-down {
+  position: relative;
+  margin-top: 2rem;
+}
+.scroll-down span {
+  display: block;
+  width: 25px;
+  height: 40px;
+  border: 2px solid #fff;
+  border-radius: 50px;
+  margin: 0 auto;
+  position: relative;
+}
+.scroll-down span::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: #ff1a1a;
+  border-radius: 50%;
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: scroll 1.5s infinite;
+}
+@keyframes scroll {
+  0% { top: 8px; opacity: 1; }
+  100% { top: 24px; opacity: 0; }
+}
+/* Hero Section with Twinkling Effect */
+.hero-banner {
+  height: 100vh;
+  position: relative;
+  background: linear-gradient(135deg, #0d0d0d, #1a1a1a, #0d0d0d);
+  overflow: hidden;
+}
+
+/* Animated glowing dots */
+.hero-banner::before, 
+.hero-banner::after {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,0,0,0.7) 2px, transparent 2px) repeat;
+  background-size: 80px 80px;
+  animation: twinkle 10s linear infinite;
+  opacity: 0.4;
+}
+
+.hero-banner::after {
+  background: radial-gradient(circle, rgba(255,255,255,0.6) 2px, transparent 2px) repeat;
+  background-size: 100px 100px;
+  animation-duration: 15s;
+  opacity: 0.3;
+}
+
+@keyframes twinkle {
+  from { transform: translateY(0) rotate(0deg); }
+  to { transform: translateY(-200px) rotate(360deg); }
+}
